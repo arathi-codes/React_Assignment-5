@@ -1,12 +1,13 @@
 import React from 'react'
-import { Link } from 'react-router-dom'
+import { NavLink } from 'react-router-dom'
+
 export default function Navbar() {
   return (
-    <div>
-      
-      <Link to = '/'>Home</Link>
-      <Link to = "/recipes">Recipes</Link>
-      <Link to = "/favourites">Favourites</Link>
+    <div className='navbar'>
+
+      <NavLink to='/'>Home</NavLink>
+      <NavLink to='/recipes'>Recipes</NavLink>
+      <NavLink to='/favourites'>Favourites</NavLink>
 
     </div>
   )

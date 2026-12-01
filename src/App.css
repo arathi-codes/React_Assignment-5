@@ -222,6 +222,13 @@ body {
     font-size: 17px;
 }
 
+.navbar a.active {
+    color: #f5d98b;
+    font-weight: bold;
+    border-bottom: 2px solid #f5d98b;
+    padding-bottom: 5px;
+}
+
 /* Recipe Buttons */
 
 .recipe-info button,
